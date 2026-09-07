@@ -109,4 +109,4 @@ I am interested in **AI Agent Platform / Developer Infrastructure**, **Senior Mo
 
 ## Support
 
-If this project saved you some time, you can [buy me a coffee](https://buymeacoffee.com/iml1s).
+If any of my work has saved you some time, you can [buy me a coffee](https://buymeacoffee.com/iml1s).
