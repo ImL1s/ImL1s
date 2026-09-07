@@ -104,3 +104,9 @@ Other maintained tools include [agent-cli-skills](https://github.com/ImL1s/agent
 ## Current focus
 
 I am interested in **AI Agent Platform / Developer Infrastructure**, **Senior Mobile / Flutter / iOS**, and **Mobile Web3 Systems** roles—especially teams that value architecture, open-source collaboration, and verifiable delivery.
+
+---
+
+## Support
+
+If this project saved you some time, you can [buy me a coffee](https://buymeacoffee.com/iml1s).
