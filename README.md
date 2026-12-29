@@ -25,6 +25,17 @@ My current focus is building provider-agnostic developer infrastructure for mult
 plan → orchestrate agents and tools → preserve context → verify behavior → release with evidence
 ```
 
+## Security research & responsible disclosure
+
+Publicly disclosed vulnerabilities with verified researcher credit. Selected findings below link to their official records.
+
+| Advisory | Product | Finding | CVSS | Official credit |
+| --- | --- | --- | --- | --- |
+| [CVE-2026-135933](https://www.cve.org/CVERecord?id=CVE-2026-135933) | WebinarIgnition | Privilege escalation | Critical 9.8 (v3.1) | Patchstack, iml1s |
+| [CVE-2026-160083](https://www.cve.org/CVERecord?id=CVE-2026-160083) | Moyasar Payments | Payment verification bypass | High 8.7 (v4.0) | VulnCheck, ImL1s |
+| [GHSA-2vr8-jf2f-w8w5](https://github.com/OrchardCMS/OrchardCore/security/advisories/GHSA-2vr8-jf2f-w8w5) | OrchardCore | Cross-container data exposure | High 7.5 (v3.1) | OrchardCMS, akari-sora |
+| [CVE-2026-136938](https://www.cve.org/CVERecord?id=CVE-2026-136938) | My Tickets | Stored XSS | High 7.2 (v3.1) | Wordfence, iml1s |
+
 ## Selected systems
 
 | Project | Engineering focus |
