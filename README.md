@@ -38,14 +38,16 @@ Publicly disclosed vulnerabilities with verified researcher credit. Selected fin
 
 ## Selected systems
 
-| Project | Engineering focus |
-| --- | --- |
-| [**resume-skills**](https://github.com/ImL1s/resume-skills) | Offline, local-only context migration across coding-agent sources and hosts, with bounded readers, inert handoffs, and a registry-derived 81-cell compatibility matrix. |
-| [**termux-flutter-wsl**](https://github.com/ImL1s/termux-flutter-wsl) | Repeatable Flutter ARM64 development on Android/Termux, including APK builds, hot reload, and a no-root workflow. |
-| [**oh-my-grok**](https://github.com/ImL1s/oh-my-grok) | Multi-agent planning, persistent execution, verification workflows, and CLI orchestration. |
-| [**acc**](https://github.com/ImL1s/acc) | A clean-room C compiler written in Rust with multiple architecture backends and repository-backed Linux, SQLite, and Redis validation. |
+| Project | Engineering focus | Stars |
+| --- | --- | :---: |
+| [**telltale**](https://github.com/ImL1s/telltale) | Flutter OBD-II telemetry and vehicle diagnostics for ELM327 adapters. | ![Stars](https://img.shields.io/github/stars/ImL1s/telltale?style=flat-square&color=0f766e) |
+| [**resume-skills**](https://github.com/ImL1s/resume-skills) | Offline, local-only context migration across coding-agent sources and hosts; bounded readers and verification. | ![Stars](https://img.shields.io/github/stars/ImL1s/resume-skills?style=flat-square&color=0f766e) |
+| [**termux-flutter-wsl**](https://github.com/ImL1s/termux-flutter-wsl) | Repeatable Flutter ARM64 development on Android/Termux, including APK builds and hot reload. | ![Stars](https://img.shields.io/github/stars/ImL1s/termux-flutter-wsl?style=flat-square&color=0f766e) |
+| [**xmrig-multi**](https://github.com/ImL1s/xmrig-multi) | Cross-platform XMRig-based mining project (archived). | ![Stars](https://img.shields.io/github/stars/ImL1s/xmrig-multi?style=flat-square&color=0f766e) |
+| [**antigravity_for_loop**](https://github.com/ImL1s/antigravity_for_loop) | Automated iteration and verification loop for AI coding agents (archived). | ![Stars](https://img.shields.io/github/stars/ImL1s/antigravity_for_loop?style=flat-square&color=0f766e) |
+| [**oh-my-grok**](https://github.com/ImL1s/oh-my-grok) | Multi-agent planning, persistent execution, verification workflows and CLI orchestration. | ![Stars](https://img.shields.io/github/stars/ImL1s/oh-my-grok?style=flat-square&color=0f766e) |
 
-Other maintained tools include [agent-cli-skills](https://github.com/ImL1s/agent-cli-skills), [charge-pilot](https://github.com/ImL1s/charge-pilot), [flutter_motion_components](https://github.com/ImL1s/flutter_motion_components), [antigravity_for_loop](https://github.com/ImL1s/antigravity_for_loop), and [devclean](https://github.com/ImL1s/devclean).
+Other tools include [acc](https://github.com/ImL1s/acc), [agent-cli-skills](https://github.com/ImL1s/agent-cli-skills), [charge-pilot](https://github.com/ImL1s/charge-pilot), [flutter_motion_components](https://github.com/ImL1s/flutter_motion_components), and [devclean](https://github.com/ImL1s/devclean).
 
 ## Upstream impact
 
